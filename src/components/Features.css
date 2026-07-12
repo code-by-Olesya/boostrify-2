@@ -1,0 +1,228 @@
+.features-section {
+  padding: 60px 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.features-card {
+  display: flex;
+  gap: 48px;
+  max-width: 1200px;
+  width: 100%;
+  background: linear-gradient(135deg, rgba(20, 20, 28, 1) 0%, rgba(10, 10, 14, 1) 100%);
+  border-radius: 60px;
+  padding: 80px;
+  position: relative;
+  border: none;
+}
+
+.features-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 60px;
+  padding: 3px;
+  background: linear-gradient(to right, #a855f7, #7e22ce);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.features-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 60px;
+  box-shadow: 0 0 70px 20px rgba(168, 85, 247, 0.15);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.features-left {
+  flex: 1.2;
+  position: relative;
+  z-index: 2;
+}
+
+.features-title {
+  font-family: var(--font-body);
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.15;
+  background: linear-gradient(135deg, #FFFFFF, #E0D6FF, #C084FC);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 20px;
+}
+
+.features-desc {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  color: #B0B0CC;
+  line-height: 1.5;
+  margin-bottom: 30px;
+  border-left: 3px solid #A855F7;
+  padding-left: 16px;
+}
+
+.features-reviews-badge {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: rgba(27, 27, 27, 1);
+  padding: 10px 24px;
+  border-radius: 60px;
+  border: 1px solid rgba(53, 53, 53, 1);
+  width: fit-content;
+}
+
+.features-avatars {
+  display: flex;
+  align-items: center;
+}
+
+.features-avatars img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  margin-left: -12px;
+  border: 2px solid #1B1B1B;
+}
+
+.features-avatars img:first-child {
+  margin-left: 0;
+}
+
+.features-rating {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.features-stars {
+  display: flex;
+  gap: 4px;
+}
+
+.features-stars img {
+  width: 20px;
+  height: 20px;
+}
+
+.features-rating span {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 14px;
+  color: #F0E6FF;
+}
+
+.features-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.feature-item {
+  background: rgba(12, 12, 22, 0.75);
+  backdrop-filter: blur(8px);
+  border-radius: 24px;
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid rgba(192, 132, 252, 0.2);
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.feature-item:hover {
+  border-color: #A855F7;
+  background: rgba(35, 30, 55, 0.8);
+  transform: translateX(6px);
+  box-shadow: 0 12px 20px -8px rgba(124, 58, 237, 0.3);
+}
+
+.feature-item-text {
+  flex: 1;
+}
+
+.feature-item h3,
+.feature-item-text h3 {
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 800;
+  background: linear-gradient(145deg, #FFFFFF, #D4C0FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 4px;
+}
+
+.feature-item-text p {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  color: #B0B0CC;
+  line-height: 1.4;
+}
+
+.feature-item-icon {
+  width: 48px;
+  height: 48px;
+  filter: drop-shadow(0 0 5px #A855F7);
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.feature-item:hover .feature-item-icon {
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .features-card {
+    flex-direction: column;
+    padding: 50px;
+    border-radius: 40px;
+  }
+  .features-card::before,
+  .features-card::after {
+    border-radius: 40px;
+  }
+  .features-title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .features-section {
+    padding: 40px 16px;
+  }
+  .features-card {
+    padding: 32px 24px;
+    border-radius: 30px;
+  }
+  .features-card::before,
+  .features-card::after {
+    border-radius: 30px;
+  }
+  .features-title {
+    font-size: 28px;
+  }
+  .features-desc {
+    font-size: 14px;
+  }
+  .features-reviews-badge {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

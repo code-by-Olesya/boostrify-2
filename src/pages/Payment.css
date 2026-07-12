@@ -1,0 +1,338 @@
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+:root {
+    --bg-dark: #0a0a0a;
+    --card-bg: #111111;
+    --accent-purple: #9d50bb;
+    --border-color: #222;
+    --text-gray: #888;
+    --input-bg: #161616;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: white;
+    font-family: 'Inter', sans-serif; /* Похож на шрифт макета */
+    margin: 0;
+    padding: 0;  
+}
+.checkout-title {
+    font-size: 4rem;
+    font-family: Akira Expanded, sans-serif; /* Похож на шрифт макета */
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 9rem;
+    margin-left: 3rem;
+}
+.checkout-wrapper {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden; 
+    padding-top: 100px; 
+    margin-bottom: 15rem;
+}
+.bg-stripe {
+    margin-top: -8rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200%;
+    height: 35.25rem; 
+    background: #a358f9;
+    transform: translate(-50%, -50%) rotate(-10deg); /* Наклон как в Figma */
+    z-index: -1; 
+}
+/* Основной контейнер */
+.checkout-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    margin-bottom: 7rem;
+    /*max-width: 1100px;*/
+}
+
+/* Общие стили секций */
+.billing-section {
+    transform: scale(1);
+    transition: transform 0.3s ease;
+    width: 50rem;
+    background: var(--card-bg);
+    border: 1.5px solid #2a1b4d; /* Темно-фиолетовая рамка */
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 0 70px 40px rgba(168, 85, 247, 0.15);
+}
+.billing-section:hover {
+    z-index: 3;
+    transform: scale(1.02);
+    border-color: #A855F7;
+    background: rgba(14, 13, 17, 0.8);
+    box-shadow: 0 12px 20px -8px rgba(124, 58, 237, 0.3);
+} 
+.summary-section {
+    transform: scale(1);
+    transition: transform 0.3s ease;
+    width: 30rem;
+    background: var(--card-bg);
+    border: 1.5px solid #2a1b4d; /* Темно-фиолетовая рамка */
+    border-radius: 20px;
+    padding: 30px;
+    height: fit-content;
+    box-shadow: 0 0 70px 40px rgba(168, 85, 247, 0.15);
+}
+.summary-section:hover {
+    transform: scale(1.02);
+    border-color: #A855F7;
+    background: rgba(14, 13, 17, 0.8);
+    box-shadow: 0 0 70px 40px rgba(168, 85, 247, 0.15);
+}
+.section-title {
+    font-size: 1.5rem;
+    font-family: Akira Expanded, sans-serif; /* Похож на шрифт макета */
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+}
+
+/* Поля ввода */
+.input-group {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+input[type="text"], select {
+    width: 100%;
+    background: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 14px 18px;
+    color: white;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border 0.3s;
+}
+input[type="text"]:focus, select:focus {
+    border-color: var(--accent-purple);
+    box-shadow: 0 0 10px rgba(157, 80, 187, 0.2);
+    background: #1e1e1e;
+}
+
+/* Методы оплаты */
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.payment-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 15px 20px;
+    cursor: pointer;
+    position: relative;
+}
+.payment-option:hover {
+    border-color: #a358f9;
+    box-shadow: 0 0 15px rgba(163, 88, 247, 0.3);
+    transform: translateX(5px); /* Легкий сдвиг вправо при наведении */
+}
+.payment-option input {
+    display: none;
+}
+@keyframes pulseGlow {
+    0% { box-shadow: 0 4px 20px rgba(123, 47, 247, 0.4); }
+    50% { box-shadow: 0 4px 30px rgba(123, 47, 247, 0.7); }
+    100% { box-shadow: 0 4px 20px rgba(123, 47, 247, 0.4); }
+}
+.radio-custom {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #444;
+    border-radius: 50%;
+    margin-right: 15px;
+    position: relative;
+}
+.label-text {
+    font-family: Poppins, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+}
+
+.radio-custom:hover {
+    border-color: var(--accent-purple);
+}
+
+.payment-option input:checked + .radio-custom::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    /*background: var(--accent-purple);*/
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.payment-option:hover {
+    border-color: var(--accent-purple);
+    box-shadow: inset 0 0 10px rgba(157, 80, 187, 0.1);
+}
+.payment-logos {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+}
+
+.payment-logos img, .single-logo {
+    height: 20px;
+    opacity: 0.8;
+}
+
+/* Чекбокс согласия */
+.terms-checkbox {
+    margin: 25px 0;
+    display: flex;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    align-items: center;
+}
+
+/* Кнопка заказа */
+.checkout-btn {
+    background: linear-gradient(90deg, #a450ff, #7b2ff7);
+    color: white;
+    border: none;
+    padding: 16px 45px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(123, 47, 247, 0.4);
+    transition: transform 0.2s;
+}
+
+.checkout-btn:hover {
+    transform: scale(1.02);
+}
+
+/* Правая часть: Order Summary */
+.summary-subtitle {
+    color: var(--text-gray);
+    font-size: 0.85rem;
+    margin-top: -15px;
+    margin-bottom: 25px;
+}
+
+.rank-card {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.rank-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.rank-item img {
+    width: 40px;
+}
+
+.arrow {
+    color: var(--text-gray);
+    font-weight: bold;
+}
+
+.price-details {
+    border-top: 1px solid #222;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    margin-bottom: 1.25rem;
+}
+
+.total-row {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 25px;
+    font-weight: 900;
+    font-size: 1.4rem;
+}
+
+.total-amount {
+    color: white;
+}
+@keyframes borderRotate {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.summary-badge {
+    border: 1px solid transparent; /* Создаем прозрачную рамку */
+    background: 
+        linear-gradient(#1a1a1a, #1a1a1a) padding-box, /* Цвет внутри карточки */
+        linear-gradient(90deg, #9b51e0, #ef66e9) border-box; /* Цвет рамки */
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 1rem;
+    background-size: 200% 200%;
+    animation: borderRotate 4s linear infinite;
+}
+.summary-badge::before {
+    background: linear-gradient(to right, #ffffffe6, #7e22ce);
+}
+.summary-badge::after {
+    box-shadow: 0 0 70px 40px rgba(168, 85, 247, 0.15);
+}
+.discount-block {
+    width: 90%;
+}
+.current-rank {
+    display: flex;
+    flex-direction: row;
+}
+.current-rank img {
+    width: 1.4rem;
+    height: 1.4rem;
+    margin-right: 10px;
+}
+.current-rank span {
+    font-size: 0.7rem;
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 1);
+}

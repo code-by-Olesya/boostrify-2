@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link rel="stylesheet" href="Payment.css">
+</head>
+<body>
+    <main class="checkout-wrapper">
+        <h1 class="checkout-title">CHECKOUT</h1>
+        <div class="bg-stripe"></div>
+        <div class="checkout-grid">
+            <section class="billing-section">
+                <h2 class="section-title">BILLING DETAILS</h2>
+                <form id="checkout-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="First Name">
+                        <input type="text" placeholder="Last Name">
+                    </div>
+                    <div class="input-group">
+                        <select>
+                            <option value="germany">🇩🇪 Germany</option>
+                        </select>
+                        <input type="text" placeholder="City">
+                    </div>
+                    <div class="input-group full-width">
+                        <input type="text" placeholder="Zip Code">
+                        <input type="text" placeholder="Address">
+                    </div>
+
+                    <h2 class="section-title payment-title">PAYMENT METHOD</h2>
+                    <div class="payment-methods">
+                        <label class="payment-option active">
+                            <input type="radio" name="payment" checked>
+                            <span class="radio-custom"></span>
+                            <span class="label-text">Credit/Debit Card</span>
+                            <div class="payment-logos">
+                                <img src="public/assets/Mastercard.png" alt="Mastercard">
+                                <img src="public/assets/Group 1073715861.png" alt="Visa">
+                                <img src="public/assets/Vector-6.png" alt="Amex">
+                                <img src="public/assets/Group 1073715862.png" alt="Discover">
+                            </div>
+                        </label>
+
+                        <label class="payment-option">
+                            <div style="display: flex; justify-content: flex-start">
+                                <input type="radio" name="payment">
+                                <span class="radio-custom"></span>
+                                <span class="label-text">PayPal</span>
+                            </div>
+                            <img src="public/assets/Group 1073716063.png" alt="PayPal" class="single-logo">
+                        </label>
+
+                        <label class="payment-option">
+                            <div style="display: flex; justify-content: flex-start">
+                                <input type="radio" name="payment">
+                                <span class="radio-custom"></span>
+                                <span class="label-text">Apple Pay</span>
+                            </div>
+                            <img src="public/assets/XMLID_34_.png" alt="Apple Pay" class="single-logo">
+                        </label>
+
+                        <label class="payment-option">
+                            <div style="display: flex; justify-content: flex-start">
+                                <input type="radio" name="payment">
+                                <span class="radio-custom"></span>
+                                <span class="label-text">Google Pay</span>
+                            </div>
+                            <div style="display: flex; flex-direction: row;">
+                                <img src="public/assets/G.png" alt="Google Pay" class="single-logo">
+                                <p>Pay</p>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="terms-checkbox">
+                        <input type="checkbox" id="terms">
+                        <label for="terms">I confirm that all the entered information is accurate and I agree to your Terms of Use.</label>
+                    </div>
+
+                    <button type="submit" class="checkout-btn">Check Out</button>
+                </form>
+            </section>
+
+            <aside class="summary-section">
+                <h2 class="section-title">ORDER SUMMARY</h2>
+                <p class="summary-subtitle">Please check complete order</p>
+                
+                <div class="summary-badge">
+                    <div class="current-rank">
+                        <img src="../assets/007c9fe318df8d339065b9dae8b8e9919aa7d34b.png" alt="Silver 3" />
+                        <span>Silver III 0-20 LP</span>
+                    </div>
+                    <span class="arrow">→</span>
+                    <div class="current-rank">
+                        <img src="../assets/de285ccf3a2c7387a6a587d8a96431dfeb9039ef.png" alt="Diamond 3" />
+                        <span class="gold-text">Gold I</span>
+                    </div>
+                </div>
+
+                <div class="discount-block">
+                    <input type="text" placeholder="Discount Code">
+                </div>
+
+                <div class="price-details">
+                    <div class="price-row">
+                        <span>Base price:</span>
+                        <span>$20.54</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Service fee (VAT incl.):</span>
+                        <span>$0.54</span>
+                    </div>
+                </div>
+
+                <div class="total-row">
+                    <span>TOTAL : </span>
+                    <span class="total-amount"> $45</span>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+</body>
+</html>

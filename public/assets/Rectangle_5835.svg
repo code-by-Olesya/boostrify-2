@@ -1,0 +1,20 @@
+<svg width="223" height="266" viewBox="0 0 223 266" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Rectangle 5835" filter="url(#filter0_f_137_398)">
+<mask id="path-1-inside-1_137_398" fill="white">
+<rect width="222.827" height="265.801" rx="15"/>
+</mask>
+<rect width="222.827" height="265.801" rx="15" stroke="url(#paint0_linear_137_398)" stroke-width="47.7487" mask="url(#path-1-inside-1_137_398)"/>
+</g>
+<defs>
+<filter id="filter0_f_137_398" x="-119.372" y="-119.372" width="461.571" height="504.545" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="59.6859" result="effect1_foregroundBlur_137_398"/>
+</filter>
+<linearGradient id="paint0_linear_137_398" x1="12.0869" y1="-4.04087" x2="244.901" y2="57.371" gradientUnits="userSpaceOnUse">
+<stop offset="0.32" stop-color="#C084FC"/>
+<stop offset="0.62" stop-color="#A64CFF"/>
+<stop offset="0.97" stop-color="#7F00FF"/>
+</linearGradient>
+</defs>
+</svg>

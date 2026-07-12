@@ -1,0 +1,61 @@
+.game-listing-page {
+  background: var(--bg-primary);
+}
+
+/* ===== Hero ===== */
+.gl-hero {
+  position: relative;
+  padding: 170px 112px 50px;
+  min-height: 300px;
+  overflow: hidden;
+}
+
+.gl-hero-glow {
+  position: absolute;
+  width: 1104px;
+  height: 1104px;
+  left: 50%;
+  top: -529px;
+  transform: translateX(-50%);
+  background: radial-gradient(50% 50% at 50% 50%, #2C2C2C 0%, rgba(8, 9, 13, 0) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.gl-hero-title {
+  font-family: 'Akira Expanded', 'Impact', 'Arial Black', sans-serif;
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 100%;
+  color: var(--text-white);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 1;
+  animation: slideInLeft 1s ease forwards;
+  max-width: 934px;
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 1024px) {
+  .gl-hero {
+    padding: 150px 40px 40px;
+  }
+  .gl-hero-title {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  .gl-hero {
+    padding: 89px 16px 30px;
+  }
+  .gl-hero-title {
+    font-size: 36px;
+    background: linear-gradient(91.5deg, #FFFFFF 47.51%, #C9C9C9 90.55%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}

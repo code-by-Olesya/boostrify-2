@@ -1,0 +1,226 @@
+.cta-section {
+  position: relative;
+  padding: 60px 112px 80px;
+}
+
+/* ===== SHARED BANNER ===== */
+.cta-banner {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 70px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+/* ===== HOME VARIANT — purple gradient + character right ===== */
+.cta-banner--home {
+  background: linear-gradient(135deg, #a855f7 0%, #7e22ce 100%);
+  padding: 60px 80px;
+  justify-content: space-between;
+}
+
+/* ===== LISTING VARIANT — photo bg + overlay ===== */
+.cta-banner--listing {
+  aspect-ratio: 1279 / 486;
+}
+
+.cta-bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 70px;
+}
+
+.cta-bg-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(221.56deg, #F3E6FF 11.92%, #C084FC 37.24%, #8538FF 66.67%, #6707FF 95.55%);
+  mix-blend-mode: soft-light;
+  border-radius: 70px;
+  z-index: 1;
+}
+
+/* ===== CONTENT ===== */
+.cta-content {
+  position: relative;
+  z-index: 2;
+  flex: 1.2;
+}
+
+.cta-banner--listing .cta-content {
+  margin: 0 6%;
+  max-width: 55%;
+}
+
+.cta-title {
+  font-family: 'Akira Expanded', 'Impact', 'Arial Black', sans-serif;
+  font-weight: 800;
+  font-size: 3rem;
+  line-height: 1.1;
+  color: var(--text-white);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.cta-text {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-white);
+  margin-bottom: 28px;
+  opacity: 0.9;
+  max-width: 500px;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 213.33px;
+  height: 61.29px;
+  background: #1B1B1B;
+  border: 1px solid #353535;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-white);
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.cta-button:hover {
+  background: #252525;
+  border-color: #555;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== CHARACTER (home only) ===== */
+.cta-image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-self: flex-end;
+  margin-top: -80px;
+  margin-right: -40px;
+}
+
+.cta-character {
+  max-width: 650px;
+  height: auto;
+  margin-top: -100px;
+  margin-right: -100px;
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.5));
+}
+
+/* ===== 1200px ===== */
+@media (max-width: 1200px) {
+  .cta-section {
+    padding: 60px 40px;
+  }
+  .cta-banner {
+    border-radius: 40px;
+  }
+  .cta-banner--home {
+    padding: 50px;
+  }
+  .cta-bg-image,
+  .cta-bg-overlay {
+    border-radius: 40px;
+  }
+  .cta-banner--listing .cta-content {
+    padding: 50px;
+  }
+  .cta-title {
+    font-size: 34px;
+  }
+  .cta-character {
+    max-width: 400px;
+    margin-top: -60px;
+    margin-right: -50px;
+  }
+}
+
+/* ===== 1024px ===== */
+@media (max-width: 1024px) {
+  .cta-banner--home {
+    flex-direction: column;
+    padding: 60px 40px;
+    text-align: center;
+  }
+  .cta-banner--home .cta-content {
+    margin-bottom: 40px;
+  }
+  .cta-banner--home .cta-text {
+    margin: 0 auto 28px;
+  }
+  .cta-image-wrapper {
+    margin: 0;
+    justify-content: center;
+    align-self: center;
+  }
+  .cta-character {
+    max-width: 350px;
+    margin: 0;
+  }
+}
+
+/* ===== 768px ===== */
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 40px 16px;
+  }
+  .cta-banner {
+    border-radius: 40px;
+  }
+  .cta-banner--home {
+    padding: 52px 28px 0;
+    text-align: left;
+    background: linear-gradient(221.56deg, #F3E6FF 11.92%, #C084FC 37.24%, #8538FF 66.67%, #6707FF 95.55%);
+  }
+  .cta-banner--listing {
+    aspect-ratio: 343 / 749;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  .cta-bg-image {
+    border-radius: 40px;
+    object-fit: cover;
+    object-position: left center;
+  }
+  .cta-bg-overlay {
+    border-radius: 40px;
+  }
+  .cta-banner--listing .cta-content {
+    padding: 40px 24px 24px;
+    max-width: 100%;
+    text-align: center;
+  }
+  .cta-banner--home .cta-content {
+    margin-bottom: 20px;
+    flex: none;
+  }
+  .cta-title {
+    font-size: 32px;
+  }
+  .cta-text {
+    font-size: 14px;
+  }
+  .cta-image-wrapper {
+    margin: 0;
+    justify-content: center;
+  }
+  .cta-character {
+    width: 130%;
+    max-width: 460px;
+    margin: 20px -28px 0 -28px;
+  }
+}

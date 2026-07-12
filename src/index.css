@@ -1,0 +1,85 @@
+@import url('https://fonts.cdnfonts.com/css/akira-expanded');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-primary: #08090D;
+  --bg-card: #121212;
+  --border-card: #1F1F1F;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --purple-primary: #8538FF;
+  --purple-light: #C084FC;
+  --purple-dark: #6707FF;
+  --purple-gradient: linear-gradient(221.56deg, #F3E6FF 11.92%, #C084FC 37.24%, #8538FF 66.67%, #6707FF 95.55%);
+  --purple-btn: linear-gradient(16.26deg, #C084FC 19.46%, #A64CFF 55.44%);
+  --text-white: #FFFFFF;
+  --text-muted: #BFC2D4;
+  --star-color: #FFC700;
+  --font-body: 'Poppins', sans-serif;
+  --font-heading: 'Akira Expanded', 'Impact', 'Arial Black', sans-serif;
+  --radius-card: 15px;
+  --radius-testimonial: 20px;
+  overflow-x: hidden;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: linear-gradient(180deg, #231827 0%, #1a1a28 0%, #08090D 0%);
+  color: var(--text-white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; transition: color 0.3s ease; }
+button { cursor: pointer; border: none; outline: none; font-family: var(--font-body); }
+img { display: block; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--purple-primary); border-radius: 4px; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-60px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(60px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes glow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+              transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-on-scroll:nth-child(2) { transition-delay: 0.15s; }
+.animate-on-scroll:nth-child(3) { transition-delay: 0.3s; }
